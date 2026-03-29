@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f0f2f5;
+    }
+    
+    /* МЕНЮ */
+    nav {
+    background: #2c3e50;
+    text-align: center;
+    padding: 20px;
+    }
+    
+    nav h1 {
+    color: white;
+    margin-bottom: 10px;
+    }
+    
+    nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    }
+    
+    nav a:hover {
+    color: #f1c40f;
+    }
+    
+    /* КОНТЕНТ */
+    .container {
+    padding: 20px;
+    }
+    
+    /* КАРТОЧКИ */
+    .card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    }
+    
+    .card:hover {
+    transform: scale(1.02);
+    }
+    
+    /* СКРЫТЫЙ ТЕКСТ */
+    .extra {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-10px);
+    overflow: hidden;
+    transition: all 0.5s ease;
+    }
+    
+    /* ЭФФЕКТ ПРИ НАВЕДЕНИИ */
+    .card:hover .extra {
+    max-height: 200px;
+    opacity: 1;
+    transform: translateY(0);
+    }
+    
+    /* ФУТЕР */
+    footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    }
+    
